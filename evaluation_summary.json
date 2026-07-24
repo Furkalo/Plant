@@ -1,0 +1,8 @@
+{
+  "accuracy": 86.51,
+  "precision": 83.12,
+  "recall": 86.51,
+  "f1_score": 84.56,
+  "num_classes": 4,
+  "samples": 182214
+}
