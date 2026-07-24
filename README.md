@@ -1,19 +1,20 @@
-1. Clone Repository
+# Clone Repository
 git clone https://github.com/pkparthk/Plant-Disease-Detection.git
 cd "Plant Disease Detection"
-2. Backend Setup
+
+## Backend Setup
 cd backend
 
-# Create virtual environment
+## Create virtual environment
 python -m venv venv
 
-# Activate virtual environment
-# Windows:
+### Activate virtual environment
+## Windows:
 venv\Scripts\activate
-# Linux/Mac:
+## Linux/Mac:
 source venv/bin/activate
 
-# Install dependencies
+## Install dependencies
 pip install -r requirements.txt
 
 # Start the API server
@@ -21,10 +22,10 @@ uvicorn app.main:app --reload --host 0.0.0.0 --port 8000
 3. Frontend Setup
 cd frontend
 
-# Install dependencies
+## Install dependencies
 npm install
 
-# Start development server
+## Start development server
 npm run dev
 
 
