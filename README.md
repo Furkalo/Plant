@@ -37,3 +37,6 @@ npm run dev
 
 <img width="1063" height="959" alt="image" src="https://github.com/user-attachments/assets/eb560371-6f90-414f-9933-6116d6342cbd" />
 
+<img width="1095" height="351" alt="image" src="https://github.com/user-attachments/assets/a26019bc-599b-4ada-9c3b-1bca1cb22ace" />
+<img width="994" height="418" alt="image" src="https://github.com/user-attachments/assets/96d46f1d-c329-4849-bb3a-04e4e2b80410" />
+
